@@ -1,0 +1,11 @@
+rng(0);
+S_Zor = randi([1,100],5,5);
+mu = mean(S_Zor(:));
+
+for i=0:5
+    for j=0:5
+        if i==j
+            S_Zor(i:j) = 0;
+        end
+    end
+end
