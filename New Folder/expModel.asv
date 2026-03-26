@@ -1,0 +1,4 @@
+function [At] = expModel(A0, At1, t1, t)
+    k = ln(At1)
+    At = A0.*e.^(k*t)
+end
